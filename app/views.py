@@ -9,3 +9,5 @@ def jspider(resquest):
     return render(resquest,'jspider.html')
 def demo(resquest):
     return render(resquest,'demo.html')
+def hello(resquest):
+    return render(resquest,'hello.html')

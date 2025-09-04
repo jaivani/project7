@@ -24,5 +24,6 @@ urlpatterns = [
     path('login/',login,name='login'),
     path('jspider/',jspider,name='jspider'),
     path('demo/',demo,name='demo'),
+    path('hello/',hello,name='hello'),
 
 ]
